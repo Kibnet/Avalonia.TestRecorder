@@ -28,6 +28,8 @@
 
   <ItemGroup>
     <Folder Include="Manual\" />
+    <Folder Include="Infrastructure\" />
+    <Folder Include="Flexible\" />
   </ItemGroup>
 
 </Project>

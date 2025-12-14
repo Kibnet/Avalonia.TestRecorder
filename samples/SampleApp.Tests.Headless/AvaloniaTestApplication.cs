@@ -9,9 +9,9 @@ public class TestAppBuilder
 {
     public static AppBuilder BuildAvaloniaApp() => AppBuilder.Configure<SampleApp.App>()
         .UsePlatformDetect()
-        .UseHeadless(new AvaloniaHeadlessPlatformOptions
-        {
-            UseHeadlessDrawing = false
-        })
+        // .UseHeadless(new AvaloniaHeadlessPlatformOptions
+        // {
+        //     UseHeadlessDrawing = false
+        // })
         .LogToTrace();
 }
